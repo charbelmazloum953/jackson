@@ -9,8 +9,7 @@ const BeginnerForm: React.FC = () => {
   const handleSubmit = () => {
     alert(`
 Name: ${name}
-Checked: ${checked}cls
-
+Checked: ${checked}
 Message: ${message}
 Selected: ${option}
     `);
@@ -72,4 +71,8 @@ Selected: ${option}
 
       {/* Button */}
       <button onClick={handleSubmit}>Submit</button>
-    <
+    </div>
+  );
+};
+
+export default BeginnerForm;

@@ -6,7 +6,7 @@ from tkinter import messagebox
 # Create window
 root = tk.Tk()
 root.title("Simple Python Form")
-root.geometry("400x350")
+root.geometry("400x850")
 
 # Input
 tk.Label(root, text="Name:").pack()
